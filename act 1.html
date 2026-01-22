@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>SIMPLE CALCULATION</h1>
+<p>Perform all operators using JS</p>
+
+<input type="number" id="num1" placeholder="Enter first number">
+<input type="number" id="num2" placeholder="Enter second number">
+<br><br>
+
+<button onclick="add()">ADD</button>
+<button onclick="sub()">SUBTRACTION</button>
+<button onclick="mul()">MULTIPLICATION</button>
+<button onclick="div()">DIVISION</button>
+
+<h2 id="result"></h2>
+
+<script>
+    var num1=66;
+    var num2=88;
+function add() {
+    let a = Number(document.getElementById("num1").value);
+    let b = Number(document.getElementById("num2").value);
+    document.getElementById("result").innerHTML = "Addition: " + (a + b);
+}
+
+function sub() {
+    let a = Number(document.getElementById("num1").value);
+    let b = Number(document.getElementById("num2").value);
+    document.getElementById("result").innerHTML = "Subtraction: " + (a - b);
+}
+
+function mul() {
+    let a = Number(document.getElementById("num1").value);
+    let b = Number(document.getElementById("num2").value);
+    document.getElementById("result").innerHTML = "Multiplication: " + (a * b);
+}
+
+function div() {
+    let a = Number(document.getElementById("num1").value);
+    let b = Number(document.getElementById("num2").value);
+    document.getElementById("result").innerHTML = "Division: " + (a / b);
+}
+</script>
+
+</body>
+</html>
+
+    
